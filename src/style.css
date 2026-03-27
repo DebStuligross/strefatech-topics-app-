@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@600;700&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* ── StrefaTECH brand theme ─────────────────────────────── */
+@theme {
+  /* Remap indigo → brand teal so all existing indigo-* classes use brand colors */
+  --color-indigo-50:  #eef3f7;
+  --color-indigo-100: #d8e5ee;
+  --color-indigo-300: #7fa8c4;
+  --color-indigo-500: #4e7a98;
+  --color-indigo-600: #3A5068;
+  --color-indigo-700: #2C3E50;
+  --color-indigo-800: #243344;
+
+  /* Remap gray backgrounds → brand warm neutrals */
+  --color-gray-50:  #FAF8F4;
+  --color-gray-100: #F0EDE8;
+
+  /* Fonts */
+  --font-sans: 'Open Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: 'Open Sans', ui-sans-serif, system-ui, sans-serif;
+  color: #2D2D2D;
+  background-color: #FAF8F4;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Raleway', sans-serif;
+}
